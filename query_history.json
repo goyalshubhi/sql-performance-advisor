@@ -1,0 +1,38 @@
+[
+  {
+    "query": "SELECT * FROM customers",
+    "time": 0.347
+  },
+  {
+    "query": "SELECT * FROM customers",
+    "time": 0.246
+  },
+  {
+    "query": "SELECT c.name, o.amount\nFROM customers c\nJOIN orders o\nON c.customer_id = o.customer_id\nWHERE o.amount > $1",
+    "time": 6.114
+  },
+  {
+    "query": "SELECT * FROM customers",
+    "time": 0.248
+  },
+  {
+    "query": "SELECT c.name, o.amount\nFROM customers c\nJOIN orders o\nON c.customer_id = o.customer_id\nWHERE o.amount > $1",
+    "time": 3.596
+  },
+  {
+    "query": "SELECT * FROM customers",
+    "time": 0.334
+  },
+  {
+    "query": "SELECT c.name, o.amount\nFROM customers c\nJOIN orders o\nON c.customer_id = o.customer_id\nWHERE o.amount > $1",
+    "time": 4.223
+  },
+  {
+    "query": "SELECT * FROM customers",
+    "time": 0.969
+  },
+  {
+    "query": "SELECT c.name, o.amount\nFROM customers c\nJOIN orders o\nON c.customer_id = o.customer_id\nWHERE o.amount > $1",
+    "time": 5.592
+  }
+]
